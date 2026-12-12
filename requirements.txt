@@ -1,0 +1,6 @@
+﻿flask>=3.0
+pillow>=10.0
+numpy>=1.24
+pyserial>=3.5
+torch>=2.1          # needed for real checkpoints; DEMO mode runs without it
+timm>=0.9           # ConvNeXt and CoAtNet ensemble members
